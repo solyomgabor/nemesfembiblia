@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+*.netrc
+.lftp/
+node_modules/
+*.zip
+.DS_Store

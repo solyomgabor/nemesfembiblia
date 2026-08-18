@@ -1,0 +1,7 @@
+---
+description: Az statikus előnézeti HTML-t soha ne módosítsd.
+globs: nemesfem-biblia-elonezet.html
+alwaysApply: true
+---
+
+A `nemesfem-biblia-elonezet.html` fájl maradjon az eredeti statikus előnézet. Soha ne szerkeszd, ne igazítsd a live landinghez. A weboldal változásai csak a `wp-content/plugins/nemesfem-biblia/` pluginban mennek.

@@ -1,0 +1,92 @@
+{
+  "bodyBg": "rgb(10, 11, 14)",
+  "bodyColor": "rgb(244, 239, 228)",
+  "bodyFont": "Manrope, -apple-system, sans-serif",
+  "h1": {
+    "sel": "h1",
+    "color": "rgb(244, 239, 228)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "font": "\"Cormorant Garamond\", Georgia, serif",
+    "fontSize": "75.2px",
+    "lineHeight": "81.216px",
+    "w": 587,
+    "h": 325,
+    "margin": "8px 0px 0px",
+    "padding": "0px"
+  },
+  "hero": {
+    "sel": ".hero",
+    "color": "rgb(244, 239, 228)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "font": "Manrope, -apple-system, sans-serif",
+    "fontSize": "16px",
+    "lineHeight": "26.4px",
+    "w": 1140,
+    "h": 1363,
+    "margin": "0px",
+    "padding": "120px 0px 70px"
+  },
+  "btn": {
+    "sel": ".btn-gold",
+    "color": "rgb(26, 20, 7)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "font": "Manrope, -apple-system, sans-serif",
+    "fontSize": "14.4px",
+    "lineHeight": "23.76px",
+    "w": 202,
+    "h": 48,
+    "margin": "0px",
+    "padding": "12px 26px"
+  },
+  "topbar": {
+    "sel": "#topbar",
+    "color": "rgb(244, 239, 228)",
+    "bg": "rgba(13, 15, 18, 0.86)",
+    "font": "Manrope, -apple-system, sans-serif",
+    "fontSize": "16px",
+    "lineHeight": "26.4px",
+    "w": 1440,
+    "h": 75,
+    "margin": "0px",
+    "padding": "13px 28px"
+  },
+  "offer": {
+    "sel": "#ajanlat",
+    "color": "rgb(244, 239, 228)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "font": "Manrope, -apple-system, sans-serif",
+    "fontSize": "16px",
+    "lineHeight": "26.4px",
+    "w": 1140,
+    "h": 3149,
+    "margin": "0px",
+    "padding": "108px 0px"
+  },
+  "wrap": {
+    "sel": ".wrap",
+    "color": "rgb(244, 239, 228)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "font": "Manrope, -apple-system, sans-serif",
+    "fontSize": "16px",
+    "lineHeight": "26.4px",
+    "w": 1140,
+    "h": 1007,
+    "margin": "0px",
+    "padding": "0px 28px"
+  },
+  "nfb": {
+    "sel": ".nfb-landing",
+    "color": "rgb(244, 239, 228)",
+    "bg": "rgba(0, 0, 0, 0)",
+    "font": "Manrope, -apple-system, sans-serif",
+    "fontSize": "16px",
+    "lineHeight": "26.4px",
+    "w": 1140,
+    "h": 13622,
+    "margin": "0px",
+    "padding": "0px"
+  },
+  "overflowX": "hidden",
+  "scrollWidth": 1440,
+  "clientWidth": 1440
+}
