@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Nemesfém Biblia
  * Description: Landing (Elementor Free), WooCommerce közvetlen rendelés és termék-ID beállítások a NEMESFÉM BIBLIA előrendeléshez.
- * Version: 1.1.76
+ * Version: 1.1.82
  * Author: Sólyom Gábor
  * Requires at least: 6.0
  * Requires PHP: 8.0
@@ -13,7 +13,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'NFB_VERSION', '1.1.76' );
+define( 'NFB_VERSION', '1.1.82' );
 define( 'NFB_PLUGIN_FILE', __FILE__ );
 define( 'NFB_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'NFB_PLUGIN_URL', plugin_dir_url( __FILE__ ) );

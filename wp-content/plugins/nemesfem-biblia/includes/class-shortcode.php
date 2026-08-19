@@ -168,8 +168,6 @@ final class NFB_Shortcode {
 		$map = array(
 			'{{NFB_IMG_1}}' => esc_url( NFB_PLUGIN_URL . 'assets/img/landing-1.png' ),
 			'{{NFB_IMG_2}}' => esc_url( NFB_PLUGIN_URL . 'assets/img/landing-2.png' ),
-			'{{NFB_IMG_2B}}' => esc_url( NFB_PLUGIN_URL . 'assets/img/landing-2b.png' ),
-			'{{NFB_IMG_2C}}' => esc_url( NFB_PLUGIN_URL . 'assets/img/landing-2c.png' ),
 		);
 		return strtr( $html, $map );
 	}
